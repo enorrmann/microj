@@ -1,0 +1,321 @@
+/* Custom Premium Sublime Text (Mariana / OneDark) Theme Stylesheet */
+
+/* Main Window and global elements */
+window {
+    background-color: #000000;
+    color: #abb2bf;
+    font-family: "Inter", "Segoe UI", "Ubuntu", sans-serif;
+}
+
+/* Header Bar Modern Styling */
+headerbar {
+    background-color: #1e2227;
+    border-bottom: 1px solid #181a1f;
+    padding: 6px 12px;
+}
+
+headerbar button {
+    background-color: #282c34;
+    border: 1px solid #181a1f;
+    color: #abb2bf;
+    border-radius: 4px;
+    padding: 5px 8px;
+    margin: 0 4px;
+    transition: all 0.2s ease-in-out;
+}
+
+headerbar button:hover {
+    background-color: #353b45;
+    color: #ffffff;
+}
+
+.header-shortcut-label {
+    font-size: 11px;
+    color: #5c6370;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* Sidebar Browser Styling */
+.sidebar-container {
+    background-color: #181a1f;
+    border-right: 1px solid #111317;
+}
+
+.sidebar-tree {
+    background-color: #181a1f;
+    color: #abb2bf;
+    padding: 8px 4px;
+}
+
+.sidebar-tree row {
+    padding: 5px 8px;
+    border-radius: 4px;
+    margin: 1px 0;
+    transition: background-color 0.15s ease;
+}
+
+.sidebar-tree row:hover {
+    background-color: #282c34;
+    color: #ffffff;
+}
+
+.sidebar-tree row:selected {
+    background-color: #2c313c;
+    color: #61afef;
+    font-weight: bold;
+}
+
+/* Text View and Editor Area Styling */
+.editor-view {
+    font-family: "JetBrains Mono", "Fira Code", "Source Code Pro", "Monospace", monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    background-color: #000000;
+    color: #abb2bf;
+}
+
+/* Diagnostic override: force editor background to red to identify source of gray */
+.editor-view,
+.editor-view * {
+    background-color: #ff0000 !important;
+    background-image: none !important;
+}
+
+/* Extra diagnostic selectors targeting GtkSourceView internals and scrolled window */
+sourceview,
+sourceview *,
+textview,
+textview *,
+#sourceview,
+#sourceview *,
+.editor-scrolled,
+.editor-scrolled * {
+    background-color: #ff0000 !important;
+    background-image: none !important;
+}
+
+/* Minimap container */
+.editor-minimap {
+    background-color: #21252b;
+    border-left: 1px solid #181a1f;
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+}
+
+.editor-minimap:hover {
+    opacity: 1.0;
+}
+
+/* GtkNotebook Tab Manager Styling */
+.main-notebook {
+    background-color: #000000;
+    border: none;
+}
+
+.main-notebook header {
+    background-color: #181a1f;
+    border-bottom: 1px solid #111317;
+    padding: 0;
+}
+
+.main-notebook tab {
+    background-color: #1e2227;
+    border-top: none;
+    border-left: none;
+    border-right: 1px solid #111317;
+    border-bottom: 2px solid transparent;
+    padding: 6px 14px;
+    color: #6d727c;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.main-notebook tab:hover {
+    background-color: #21252b;
+    color: #abb2bf;
+}
+
+.main-notebook tab:checked {
+    background-color: #000000;
+    color: #ffffff;
+    border-bottom: 2px solid #528bff; /* Standard Sublime Active blue underline highlight */
+}
+
+/* Tab Header elements */
+.tab-title-label {
+    font-size: 12px;
+}
+
+/* ● dot shown when file has unsaved changes */
+.tab-modified-dot {
+    font-size: 10px;
+    color: #e5c07b;
+    margin-right: 3px;
+}
+
+.tab-close-btn {
+    font-size: 14px;
+    font-weight: bold;
+    color: #5c6370;
+    margin-left: 4px;
+    padding: 0 4px;
+    border-radius: 50%;
+    transition: all 0.15s ease;
+}
+
+.tab-close-btn:hover {
+    background-color: #e06c75;
+    color: #ffffff;
+}
+
+/* Bottom Status Bar */
+.status-bar {
+    background-color: #181a1f;
+    border-top: 1px solid #111317;
+    color: #5c6370;
+    font-size: 11px;
+    padding: 4px 12px;
+}
+
+.status-label {
+    font-weight: bold;
+}
+
+/* Sublime-style Fuzzy Search Overlay (Ctrl+P) */
+.search-overlay-box {
+    background-color: #21252b;
+    border: 1px solid #181a1f;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    padding: 4px;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.search-entry {
+    background-color: #1e2227;
+    color: #ffffff;
+    border: 1px solid #181a1f;
+    border-radius: 6px;
+    font-size: 14px;
+    padding: 6px;
+}
+
+.search-list {
+    background-color: #21252b;
+    border: none;
+}
+
+.search-list row {
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin: 2px 4px;
+    background-color: transparent;
+    transition: background-color 0.15s ease;
+}
+
+.search-list row:hover {
+    background-color: #2c313c;
+}
+
+.search-list row:selected {
+    background-color: #2c313c;
+}
+
+.search-item-title {
+    font-weight: bold;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.search-item-path {
+    font-size: 10px;
+    color: #5c6370;
+}
+
+.search-empty-label {
+    padding: 16px;
+    color: #5c6370;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Autocomplete Popover (IntelliSense) Styling */
+.autocomplete-popover {
+    background-color: #21252b;
+    border: 1px solid #181a1f;
+    border-radius: 6px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    padding: 0;
+}
+
+.autocomplete-list {
+    background-color: #21252b;
+    border: none;
+}
+
+.autocomplete-list row {
+    padding: 4px 8px;
+    border-bottom: 1px solid #181a1f;
+    background-color: transparent;
+    transition: background-color 0.1s ease;
+}
+
+.autocomplete-list row:hover {
+    background-color: #2c313c;
+}
+
+.autocomplete-list row:selected {
+    background-color: #2c313c;
+}
+
+.autocomplete-item-name {
+    font-family: "JetBrains Mono", "Monospace", monospace;
+    font-size: 12px;
+    color: #abb2bf;
+}
+
+.autocomplete-item-type {
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+/* Autocomplete Type Tags (OneDark Colors) */
+.type-keyword {
+    background-color: rgba(198, 120, 221, 0.1);
+    color: #c678dd;
+}
+
+.type-class {
+    background-color: rgba(229, 192, 123, 0.1);
+    color: #e5c07b;
+}
+
+.type-method {
+    background-color: rgba(97, 175, 239, 0.1);
+    color: #61afef;
+}
+
+.type-variable {
+    background-color: rgba(224, 108, 117, 0.1);
+    color: #e06c75;
+}
+
+/* Thin modern scrollbars */
+scrollbar {
+    background: transparent;
+}
+
+scrollbar slider {
+    background-color: rgba(92, 99, 112, 0.4);
+    border-radius: 4px;
+    min-width: 8px;
+    min-height: 8px;
+}
+
+scrollbar slider:hover {
+    background-color: rgba(92, 99, 112, 0.7);
+}

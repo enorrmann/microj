@@ -75,12 +75,6 @@ headerbar button:hover {
     color: #abb2bf;
 }
 
-/* Diagnostic override: force editor background to red to identify source of gray */
-.editor-view,
-.editor-view * {
-    background-color: #ff0000 !important;
-    background-image: none !important;
-}
 
 /* Extra diagnostic selectors targeting GtkSourceView internals and scrolled window */
 sourceview,

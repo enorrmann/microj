@@ -4,6 +4,8 @@
 #include <graphene.h>
 #include <cairo.h>
 
+static void on_view_snapshot(GtkWidget *widget, GtkSnapshot *snapshot, gpointer user_data);
+
 static void on_buffer_changed(GtkTextBuffer *buffer, gpointer user_data) {
     EditorTab *tab = (EditorTab *)user_data;
     if (!tab->is_modified) {
@@ -85,7 +87,7 @@ EditorTab *editor_tab_new(const char *file_path) {
         // Remove existing tag if present
         GtkTextTagTable *tt = gtk_text_buffer_get_tag_table(textbuf);
         if (tt && gtk_text_tag_table_lookup(tt, "diagnostic-bg") == NULL) {
-            gtk_text_buffer_create_tag(textbuf, "diagnostic-bg", "background", "#ff0000", NULL);
+         //   gtk_text_buffer_create_tag(textbuf, "diagnostic-bg", "background", "#ff0000", NULL);
         }
     }
 
@@ -168,7 +170,7 @@ gboolean editor_tab_load_file(EditorTab *tab, const char *file_path) {
     gtk_text_buffer_get_start_iter(textbuf, &start);
     gtk_text_buffer_get_end_iter(textbuf, &end);
     if (gtk_text_buffer_get_tag_table(textbuf) && gtk_text_tag_table_lookup(gtk_text_buffer_get_tag_table(textbuf), "diagnostic-bg")) {
-        gtk_text_buffer_apply_tag_by_name(textbuf, "diagnostic-bg", &start, &end);
+       // gtk_text_buffer_apply_tag_by_name(textbuf, "diagnostic-bg", &start, &end);
     }
 
     // Unblock the changed signal

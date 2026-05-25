@@ -3,6 +3,8 @@
 #include <string.h>
 #include <ctype.h>
 
+static gboolean buffer_has_class(GtkTextView *view, const char *class_name);
+
 // Java Keywords List
 static const char *java_keywords[] = {
     "abstract", "assert", "boolean", "break", "byte", "case", "catch", "char",

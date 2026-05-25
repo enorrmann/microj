@@ -37,8 +37,6 @@ EditorTab *editor_tab_new(const char *file_path) {
 
     // 2. Create GtkSourceBuffer and GtkSourceView
     tab->buffer = gtk_source_buffer_new(NULL);
-    // Ensure no gtksourceview style scheme is applied so CSS controls background
-    gtk_source_buffer_set_style_scheme(GTK_SOURCE_BUFFER(tab->buffer), NULL);
     tab->view = gtk_source_view_new_with_buffer(tab->buffer);
     
     // Add custom CSS class to the editor view

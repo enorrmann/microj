@@ -75,17 +75,14 @@ headerbar button:hover {
     color: #abb2bf;
 }
 
-
-/* Extra diagnostic selectors targeting GtkSourceView internals and scrolled window */
-sourceview,
-sourceview *,
-textview,
-textview *,
-#sourceview,
-#sourceview *,
-.editor-scrolled,
-.editor-scrolled * {
-    background-color: #ff0000 !important;
+.editor-view sourceview,
+.editor-view sourceview *,
+.editor-view textview,
+.editor-view textview *,
+.editor-view text,
+.editor-view text * {
+    color: #abb2bf;
+    background-color: transparent !important;
     background-image: none !important;
 }
 
